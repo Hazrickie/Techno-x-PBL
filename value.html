@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClackClackLight | Value</title>
+   <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <style>
+    :root {
+      --primary: #28a745;
+      --primary-light: #5cd877;
+      --accent: #7cf0a5;
+      --dark: #0a1c0f;
+      --darker: #07160b;
+      --light: #ffffff;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--darker);
+      color: var(--light);
+      margin: 0;
+      padding: 0;
+    }
+    nav {
+      background: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(10px);
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      padding: 0 2rem;
+    }
+
+    .js-logo {
+
+      margin-right: 20px;
+      
+    }
+
+    .nav-links {
+      margin-left: 500px;
+      margin-right: 40px;
+      margin-top: 25px;
+      display: flex;
+      gap: 1rem;
+    }
+
+    .nav-button {
+      color: var(--light);
+      text-decoration: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 25px;
+      border: 1px solid transparent;
+      transition: 0.3s;
+    }
+
+    .nav-button:hover,
+    .nav-button.active {
+      border-color: var(--primary-light);
+      background: rgba(40, 167, 69, 0.2);
+      box-shadow: 0 0 10px rgba(40, 167, 69, 0.5);
+    }
+
+    header {
+      text-align: center;
+      padding: 5rem 2rem 2rem;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      background: linear-gradient(to right, var(--primary-light), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .value-section {
+      text-align: center;
+    }
+
+    .value-card {
+      background-color: rgba(92, 216, 119, 0.05);
+      border: 1px solid rgba(92, 216, 119, 0.2);
+      border-radius: 15px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 0 20px rgba(92, 216, 119, 0.1);
+    }
+
+    .value-card h2 {
+      color: var(--primary-light);
+      margin-bottom: 1rem;
+    }
+
+    .value-card p {
+      color: #ccc;
+      font-size: 1.1rem;
+      margin: 0 auto;
+      max-width: 800px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: #000;
+      border-top: 1px solid #333;
+    }
+
+    footer p {
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+ <nav>
+    <div class="nav-container">
+      <div class="js-logo"><img src="logo.png" width="130px"></div></div>
+      <div class="nav-links">
+        <a href="index.html" class="nav-button">Home</a>
+        <a href="roles.html" class="nav-button">Roles</a>
+        <a href="product.html" class="nav-button">Product</a>
+        <a href="value.html" class="nav-button">Value</a>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <h1 class="animate__animated animate__fadeInUp">Our Value</h1>
+    <p class="animate__animated animate__fadeInUp animate__delay-1s">What makes ClackClackLight valuable to the world</p>
+  </header>
+
+  <div class="container">
+    <div class="value-section animate__animated animate__fadeInUp">
+      <div class="value-card">
+        <h2>Convenience</h2>
+        <p>
+          ClackClackLight will turn on/off automatically without needing to get up or reach for a switch.
+        </p>
+      </div>
+
+      <div class="value-card">
+        <h2>Energy Efficiency</h2>
+        <p>
+          ClackClackLight prevents lights from being left on unnecessarily, saving electricity.
+        </p>
+      </div>
+
+      <div class="value-card">
+        <h2>Eco-Friendly Innovation</h2>
+        <p>
+          ClackClackLight made with recycled materials, promoting sustainability while reducing waste.
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 AlphaPreneur Team. All rights reserved.</p>
+  </footer>
+</body>
+</html>
